@@ -1,4 +1,4 @@
-# 🦉 Jogo de Sobrevivência / Desvio (C++ + Raylib)
+# Jogo de Sobrevivência / Desvio (C++ + Raylib)
 
 Um jogo 2D desenvolvido em **C++** com a biblioteca [**Raylib**](https://www.raylib.com/), onde o objetivo é controlar um personagem animado com *sprite sheet* e desviar de inimigos que caem do topo da tela pelo maior tempo possível para bater o próprio recorde.
 
