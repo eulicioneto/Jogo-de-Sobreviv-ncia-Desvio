@@ -4,3 +4,4 @@ Makefile.Android
 resources
 output
 .vscode
+*.exe
